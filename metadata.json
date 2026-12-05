@@ -1,0 +1,6 @@
+{
+  "name": "Udyam Saathi",
+  "description": "Grow Smarter. Sell Better. Agentic AI operations copilot for small Indian businesses, grocery shops, and local merchants.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
